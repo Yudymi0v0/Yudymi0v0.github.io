@@ -129,7 +129,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">1</span>
+          <span class="site-state-item-count">2</span>
           <span class="site-state-item-name">posts</span>
         </a>
       </div>
@@ -147,6 +147,147 @@
     </div>
 
     <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="http://example.com/2026/03/19/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2-%E5%BC%80%E5%A7%8B%E6%90%AD%E5%BB%BA/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="John Doe">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Hexo">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Hexo">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/03/19/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2-%E5%BC%80%E5%A7%8B%E6%90%AD%E5%BB%BA/" class="post-title-link" itemprop="url">我的第一篇博客--开始搭建</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+      
+
+      <time title="Created: 2026-03-19 20:07:27 / Modified: 22:33:30" itemprop="dateCreated datePublished" datetime="2026-03-19T20:07:27+08:00">2026-03-19</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h1 id="Hello-my-first-blog"><a href="#Hello-my-first-blog" class="headerlink" title="Hello,my first blog"></a>Hello,my first blog</h1><h2 id="引言"><a href="#引言" class="headerlink" title="引言"></a>引言</h2><p>​		终于开始尝试搭建自己的博客了，第一篇就只是对搭建的记录。之后准备主要将这里作为自己的记录站。此篇是基于刨根问底的思维去对博客与一些技术进行了解和学习。<br>​		</p>
+<h2 id="1-开始搭建"><a href="#1-开始搭建" class="headerlink" title="1.开始搭建"></a>1.开始搭建</h2><h3 id="相关资料"><a href="#相关资料" class="headerlink" title="- 相关资料"></a>- 相关资料</h3><p>​		无论是问llm或者在b站搜索博客搭建，显示推荐新手的主要就是那几个，hexo、hugo、jekyll，称为**<u>静态网站生成器</u>**。</p>
+<p>​	<strong>动态网站：<strong>网页不是事先存在的 HTML 文件，而是当用户访问时，由服务器</strong>实时拼装</strong>出来的。<br>​	<strong>静态网站：<strong>它是互联网上最基础、最原始的一种网站形式。简单来说，<strong>静态网站就是由一组固定内容的文件构成的网站</strong>。这里的“静态”指的是网站的每一个页面都是一个</strong>实实在在存在的、内容固定不变</strong>的物理文件。</p>
+<p>​	好消息是这让静态网站不会遭受像动态网站一样的如 SQL 注入（一种通过向数据库注入恶意代码来攻击网站的方式）、后台弱密码等攻击。</p>
+<h3 id="寻找傻瓜教程"><a href="#寻找傻瓜教程" class="headerlink" title="- 寻找傻瓜教程"></a>- 寻找傻瓜教程</h3><p>​		在一番挑拣中找到了你——【[教程]Hexo &amp; Github搭建自己的专属博客】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Eg41157tL/?share_source=copy_web&vd_source=15ca7a1758cbc44cee4ccfc3a3beca43">https://www.bilibili.com/video/BV1Eg41157tL/?share_source=copy_web&amp;vd_source=15ca7a1758cbc44cee4ccfc3a3beca43</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=504901726&bvid=BV1Eg41157tL&cid=393317199&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+<p>主要是声音、界面清晰，讲解不拖沓，内容清楚明确。十分适合作为一个简陋的开始。</p>
+<h3 id="安装Git和NodeJS"><a href="#安装Git和NodeJS" class="headerlink" title="- 安装Git和NodeJS"></a>- 安装Git和NodeJS</h3><p>​		十分令人省心的是我已事先安过，可喜可贺。作为菜鸟第一次享受到了已拥有基础工具的快感。然后再Git中绑定Github账号，打开Git Bash并且输入命令：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config --global user.name &quot;your name&quot;</span><br><span class="line">git config --global user.email email@example.com</span><br></pre></td></tr></table></figure>
+
+<p>​		不禁令人震惊git是什么竟有如此神力与github联动？它们之间有何关联呢。带着好奇的心情搜索到了此视频：【Git + GitHub 10分钟完全入门】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1KD4y1S7FL/?share_source=copy_web&vd_source=15ca7a1758cbc44cee4ccfc3a3beca43">https://www.bilibili.com/video/BV1KD4y1S7FL/?share_source=copy_web&amp;vd_source=15ca7a1758cbc44cee4ccfc3a3beca43</a></p>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=711226636&bvid=BV1KD4y1S7FL&cid=206667600&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>		
+
+<p>​		Git,我们使用人数众多的分布式版本控制系统，不过这个视频只讲了部分操作，让我更理解程序员是如何通过git控制仓库的，但是git为什么能控制GitHub？这里引用d老师的倾情讲解：</p>
+<p>​		1. Git：本地的版本控制工具</p>
+<p>​		首先，Git 是一个<strong>工具</strong>，它被安装在你的<strong>本地电脑</strong>上。</p>
+<ul>
+<li><strong>它的核心作用</strong>：记录你项目文件夹里的每一次改动。就像玩电子游戏时的“存档”功能。你可以随时回到任何一个“存档点”（版本），查看谁在什么时候改了什么地方，甚至可以创建一个新的实验性分支去尝试新功能，如果搞砸了，再回到主分支就好，完全不影响主线。</li>
+<li><strong>它如何工作</strong>：它在你项目的根目录下创建一个隐藏的 <code>.git</code> 文件夹。这个文件夹就是你的“时光机核心”，里面记录着整个项目的所有版本历史、分支信息等。所有版本控制的操作（如 <code>git add</code>， <code>git commit</code>， <code>git branch</code>）都是在你自己的电脑上进行的，<strong>完全不需要联网</strong>。</li>
+</ul>
+<p><strong>所以，Git 是一个离线的、本地的版本控制工具。</strong></p>
+<p>​		2. GitHub：基于 Git 的代码托管平台</p>
+<p>​		而 GitHub 是一个<strong>网站</strong>（或者说是一个在线服务平台）。它建在云端，你需要注册账号，通过互联网来访问。</p>
+<ul>
+<li><strong>它的核心作用</strong>：<ol>
+<li><strong>作为云端备份</strong>：你可以把你本地电脑上用 Git 管理的项目（称为“仓库”&#x2F;Repository）“推”到 GitHub 上。这样，即使你的电脑硬盘坏了，代码也不会丢失。</li>
+<li><strong>作为协作中心</strong>：它让你的项目可以被团队成员甚至全世界的开发者看到。大家可以把你仓库的代码“拉”到自己电脑上修改，然后通过 GitHub 提供的“Pull Request”（拉取请求）功能，申请把你的修改合并到原项目中。这让多人协作开发变得非常清晰和高效。</li>
+<li><strong>提供额外功能</strong>：GitHub 在 Git 的基础上，增加了许多可视化工具和协作功能，比如 Issue（问题追踪）、Wiki（文档）、Project（项目管理看板）、GitHub Actions（自动化工作流）等。</li>
+</ol>
+</li>
+</ul>
+<p><strong>所以，GitHub 是一个在线的、基于 Git 的代码托管和协作平台。</strong></p>
+<p>​		——所以对以上代码问题的最终答案为：当你用 <code>git config --global user.name &quot;Your Name&quot;</code> 和 <code>git config --global user.email &quot;your@email.com&quot;</code> 时，你只是在告诉 Git：“嘿，以后我用你的时候，只要是新建的‘存档点’（commit），都帮我签上这个名字和邮箱。”<br>​		…原来如此，早知道不特地与github名称对齐了。并且得知：</p>
+<ul>
+<li>当你 <code>git push</code> 将一堆提交推送到 GitHub 上时，GitHub 会查看每个提交记录里的 <code>user.email</code> 字段。</li>
+<li>然后，GitHub 会在自己的用户数据库里查找，<strong>有没有哪个用户的注册邮箱和这个提交里的邮箱是相同的？</strong><ul>
+<li><strong>如果匹配上了</strong>：GitHub 就把那个用户的头像，挂在这个提交的旁边。让你感觉是这个用户提交的。</li>
+<li><strong>如果没有匹配上</strong>：GitHub 就会显示一个默认的灰色头像，并显示提交里写的那个名字（比如你乱写的”撒旦法”），旁边会标注一个“Unverified”（未验证）的黄色警告标签。</li>
+</ul>
+</li>
+</ul>
+<h3 id="安装Hexo"><a href="#安装Hexo" class="headerlink" title="-安装Hexo"></a>-安装Hexo</h3><p>​		使用命令<code>npm install -g hexo-cli</code> 安装Hexo。<br>​		所以，npm是什么？怎么工作的？</p>
+<ul>
+<li><p>npm 是 <strong>Node Package Manager</strong> 的缩写，即 <strong>Node 包管理器</strong>。npm 是 JavaScript 世界的“应用商店”和“包管理管家”。通过 <code>package.json</code> 描述项目需求，通过 <code>node_modules</code> 存储依赖，通过命令行完成安装、更新、发布等操作。它的设计让开发者可以轻松复用他人代码，也方便将自己的代码分享给全世界。理解 npm 的工作机制，能让你在 JavaScript 开发中更加游刃有余。</p>
+<p>  安装完成之后就可以使用Hexo命令，所以你知道的，Hexo是如何能成为一个命令的？！</p>
+</li>
+<li><p>我们知道了命令是通过Node.js代码实现的，Node.js 之所以能支持编写这样的命令，是因为它提供了：</p>
+<ul>
+<li><strong>在命令行运行 JavaScript 的能力</strong>（通过 <code>node</code> 命令）</li>
+<li><strong>通过 Shebang 让脚本可独立执行</strong>（结合文件权限）</li>
+<li><strong>通过 <code>process.argv</code> 获取用户输入</strong></li>
+<li><strong>丰富的内置模块实现文件操作、网络等功能</strong></li>
+<li><strong>配合 npm 的包管理和链接机制，轻松分发和安装</strong></li>
+</ul>
+<p>  开发者利用这些基础能力，就能构建出像 Hexo 一样强大、易用的命令行工具。你之前使用的 <code>hexo init</code>，本质上就是 Node.js 在背后读取了你的指令，然后执行了一串文件操作代码。</p>
+<p>  之乎者也（，总之进行了进一步了解。</p>
+</li>
+</ul>
+<h3 id="新建文件"><a href="#新建文件" class="headerlink" title="-新建文件"></a>-新建文件</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo init myBlog</span><br><span class="line">cd myBlog</span><br><span class="line">npm install</span><br></pre></td></tr></table></figure>
+
+<p>​		文件夹里的文件就建立好了。不过这时我遭遇了个虽迟但到的报错——喜闻乐见的permission denied。发生在所有建立、删除修改文件等。嫌麻烦的我打开了设置中的sudo使用权，我们可以直接用sudo了！但好景不长。在git bash中使用sudo有不明问题，只会跳出一个新的终端执行窗口然后执行到一半消失。无奈只好用cmd的管理员权限繁琐地打开所在文件并输入以上命令，令人安心地运行成功了，——之后都在cmd中执行命令，却不曾想也为之后的问题埋下了伏笔。所以，终端，cmd，git bash的区别为什么？！</p>
+<ul>
+<li><p><strong>终端</strong>：本身<strong>不执行命令</strong>，它只是一个<strong>窗口</strong>，一个用来显示文字输入和输出的界面。它就像一个画框，框里面运行着什么，才决定了它能做什么。</p>
+</li>
+<li><p><strong>cmd:<strong>CMD（命令提示符，Command Prompt）是 Windows 操作系统</strong>自带的一个应用程序</strong>。它既是一个终端窗口，也内置了一个特定的“壳程序”。</p>
+</li>
+<li><p>**Git Bash:**Git Bash 是随着 <strong>Git for Windows</strong> 一起安装的一个应用程序。它诞生的原因是：Git 本身是在 Linux 系统上开发的，很多操作依赖 Linux 的命令行环境。为了让 Windows 用户也能方便地用 Git，开发者就在 Windows 上模拟了一个 Linux 命令行环境。</p>
+<p>  好的那么在执行sudo出问题确实大概是情有可原对吧？</p>
+</li>
+</ul>
+<h3 id="在本地运行"><a href="#在本地运行" class="headerlink" title="- 在本地运行"></a>- 在本地运行</h3><p>​		伟大的命令 <code>hexo s</code>就可以在本地运行了，可在<a href="http://localhost:4000中打开预览效果。">http://localhost:4000中打开预览效果。</a></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
 
     
 
