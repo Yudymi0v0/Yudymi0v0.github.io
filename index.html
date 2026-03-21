@@ -129,7 +129,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">2</span>
+          <span class="site-state-item-count">3</span>
           <span class="site-state-item-name">posts</span>
         </a>
       </div>
@@ -147,6 +147,105 @@
     </div>
 
     <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="http://example.com/2026/03/21/%E7%AC%AC%E4%B8%89%E5%91%A8%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="John Doe">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Hexo">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Hexo">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/03/21/%E7%AC%AC%E4%B8%89%E5%91%A8%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97/" class="post-title-link" itemprop="url">第三周学习日志</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+      
+
+      <time title="Created: 2026-03-21 15:27:20 / Modified: 17:46:08" itemprop="dateCreated datePublished" datetime="2026-03-21T15:27:20+08:00">2026-03-21</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h1 id="26-3-21-周六"><a href="#26-3-21-周六" class="headerlink" title="26-3-21  周六"></a>26-3-21  周六</h1><h3 id="1-操作系统的cg作业——下午两点，耗时一小时左右"><a href="#1-操作系统的cg作业——下午两点，耗时一小时左右" class="headerlink" title="1.操作系统的cg作业——下午两点，耗时一小时左右"></a>1.操作系统的cg作业——下午两点，耗时一小时左右</h3><p>​		之前看了蜂考的学习视频，通过讲义复习，但能直接做出来的选择（包括不确定的）占据百分之七十吧，填空题更是只有五分之一（总共五题），第一章的概念很多，我也没有特地去背，所以操作系统真是需要背诵的学科啊。<br>​		对于简答题，这大概是用来巩固知识的，靠蜂考的讲义会学习不到很多细节。但总体来说作为相对来说的速成课已经可以了，得出的结论是，操作系统无论是否想，还是一定得听的啊！</p>
+<h3 id="2-组成原理的两道题——下午两点五十五，耗时十分钟左右"><a href="#2-组成原理的两道题——下午两点五十五，耗时十分钟左右" class="headerlink" title="2.组成原理的两道题——下午两点五十五，耗时十分钟左右"></a>2.组成原理的两道题——下午两点五十五，耗时十分钟左右</h3><p>​		MIPS，CPI的概念，一个公式MIPS&#x3D;频率(f)&#x2F;CPI</p>
+<pre><code>	1. CPI
+</code></pre>
+<p><strong>Cycles Per Instruction</strong>，即<strong>执行每条指令所需的平均时钟周期数</strong>。</p>
+<ul>
+<li><strong>含义</strong>：表示 CPU 执行一条指令平均需要多少个机器周期（时钟周期）。它反映了 CPU 的<strong>微架构效率</strong>。</li>
+<li><strong>公式</strong>：CPI&#x3D;程序执行消耗的总时钟周期数程序包含的总指令条数<em>CP**I</em>&#x3D;程序包含的总指令条数程序执行消耗的总时钟周期数</li>
+<li><strong>特点</strong>：CPI 是一个<strong>越小越好</strong>的指标。现代处理器通过流水线、超标量等技术，可以让 CPI 小于 1（即一个周期执行多条指令）。</li>
+</ul>
+<ol start="2">
+<li>MIPS</li>
+</ol>
+<p><strong>Million Instructions Per Second</strong>，即<strong>每秒执行多少百万条指令</strong>。</p>
+<ul>
+<li><strong>含义</strong>：衡量 CPU 的<strong>整数运算性能</strong>或指令执行速度，表示单位时间内能处理多少指令。</li>
+<li><strong>公式</strong>：MIPS&#x3D;指令条数执行时间×106&#x3D;主频（Hz）CPI×106<em>M<strong>I</strong>PS</em>&#x3D;执行时间×106指令条数&#x3D;<em>CP**I</em>×106主频（Hz）</li>
+<li><strong>特点</strong>：MIPS 是一个<strong>越大越好</strong>的指标。但它在比较不同架构的 CPU 时存在局限性，因为不同 CPU 执行一条“指令”所完成的工作量可能差异很大（例如，RISC 和 CISC 架构的比较）。</li>
+</ul>
+<ol start="3">
+<li>两者的关系</li>
+</ol>
+<p>两者通过**主频（时钟频率）**紧密关联：</p>
+<p>MIPS&#x3D;主频（MHz）CPI<em>M<strong>I</strong>PS</em>&#x3D;<em>CP**I</em>主频（MHz）</p>
+<ul>
+<li>如果 CPU 的 <strong>CPI 较小</strong>，说明执行每条指令效率高，在相同主频下 <strong>MIPS 值会更高</strong>。</li>
+<li>单纯提高主频而不优化 CPI，性能提升可能有限；而通过优化流水线降低 CPI，即使主频不变，MIPS 也会上升。</li>
+</ul>
+<h3 id="3-web作业——三点五十，耗时两小时左右"><a href="#3-web作业——三点五十，耗时两小时左右" class="headerlink" title="3.web作业——三点五十，耗时两小时左右"></a>3.web作业——三点五十，耗时两小时左右</h3><p>​		目前花费的时间是最长的一次作业。一共五道题全都是翻书找答案，说是收获也不大，其实不如直接扔给ai然后再看答案来的快，心理压力也小，多亏了这个san值算是耗尽了——又无聊又麻烦的任务最好还是避免好。所以吃饭吃饭。</p>
+<p>​		</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
 
     
 
@@ -184,9 +283,15 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">Posted on</span>
-      
 
-      <time title="Created: 2026-03-19 20:07:27 / Modified: 22:33:30" itemprop="dateCreated datePublished" datetime="2026-03-19T20:07:27+08:00">2026-03-19</time>
+      <time title="Created: 2026-03-19 20:07:27" itemprop="dateCreated datePublished" datetime="2026-03-19T20:07:27+08:00">2026-03-19</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">Edited on</span>
+      <time title="Modified: 2026-03-21 18:53:37" itemprop="dateModified" datetime="2026-03-21T18:53:37+08:00">2026-03-21</time>
     </span>
 
   
@@ -204,14 +309,14 @@
 <p>​	<strong>动态网站：<strong>网页不是事先存在的 HTML 文件，而是当用户访问时，由服务器</strong>实时拼装</strong>出来的。<br>​	<strong>静态网站：<strong>它是互联网上最基础、最原始的一种网站形式。简单来说，<strong>静态网站就是由一组固定内容的文件构成的网站</strong>。这里的“静态”指的是网站的每一个页面都是一个</strong>实实在在存在的、内容固定不变</strong>的物理文件。</p>
 <p>​	好消息是这让静态网站不会遭受像动态网站一样的如 SQL 注入（一种通过向数据库注入恶意代码来攻击网站的方式）、后台弱密码等攻击。</p>
 <h3 id="寻找傻瓜教程"><a href="#寻找傻瓜教程" class="headerlink" title="- 寻找傻瓜教程"></a>- 寻找傻瓜教程</h3><p>​		在一番挑拣中找到了你——【[教程]Hexo &amp; Github搭建自己的专属博客】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Eg41157tL/?share_source=copy_web&vd_source=15ca7a1758cbc44cee4ccfc3a3beca43">https://www.bilibili.com/video/BV1Eg41157tL/?share_source=copy_web&amp;vd_source=15ca7a1758cbc44cee4ccfc3a3beca43</a></p>
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=504901726&bvid=BV1Eg41157tL&cid=393317199&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=504901726&bvid=BV1Eg41157tL&cid=393317199&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 <p>主要是声音、界面清晰，讲解不拖沓，内容清楚明确。十分适合作为一个简陋的开始。</p>
 <h3 id="安装Git和NodeJS"><a href="#安装Git和NodeJS" class="headerlink" title="- 安装Git和NodeJS"></a>- 安装Git和NodeJS</h3><p>​		十分令人省心的是我已事先安过，可喜可贺。作为菜鸟第一次享受到了已拥有基础工具的快感。然后再Git中绑定Github账号，打开Git Bash并且输入命令：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config --global user.name &quot;your name&quot;</span><br><span class="line">git config --global user.email email@example.com</span><br></pre></td></tr></table></figure>
 
 <p>​		不禁令人震惊git是什么竟有如此神力与github联动？它们之间有何关联呢。带着好奇的心情搜索到了此视频：【Git + GitHub 10分钟完全入门】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1KD4y1S7FL/?share_source=copy_web&vd_source=15ca7a1758cbc44cee4ccfc3a3beca43">https://www.bilibili.com/video/BV1KD4y1S7FL/?share_source=copy_web&amp;vd_source=15ca7a1758cbc44cee4ccfc3a3beca43</a></p>
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=711226636&bvid=BV1KD4y1S7FL&cid=206667600&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>		
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=711226636&bvid=BV1KD4y1S7FL&cid=206667600&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>		
 
 <p>​		Git,我们使用人数众多的分布式版本控制系统，不过这个视频只讲了部分操作，让我更理解程序员是如何通过git控制仓库的，但是git为什么能控制GitHub？这里引用d老师的倾情讲解：</p>
 <p>​		1. Git：本地的版本控制工具</p>

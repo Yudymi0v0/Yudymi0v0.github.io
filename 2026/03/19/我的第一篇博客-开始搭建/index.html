@@ -28,7 +28,7 @@
 <meta property="og:description" content="Hello,my first blog引言​		终于开始尝试搭建自己的博客了，第一篇就只是对搭建的记录。之后准备主要将这里作为自己的记录站。此篇是基于刨根问底的思维去对博客与一些技术进行了解和学习。​		 1.开始搭建- 相关资料​		无论是问llm或者在b站搜索博客搭建，显示推荐新手的主要就是那几个，hexo、hugo、jekyll，称为**静态网站生成器**。 ​	动态网站：网页不是事先存在的">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2026-03-19T12:07:27.000Z">
-<meta property="article:modified_time" content="2026-03-19T14:33:30.984Z">
+<meta property="article:modified_time" content="2026-03-21T10:53:37.415Z">
 <meta property="article:author" content="John Doe">
 <meta name="twitter:card" content="summary">
 
@@ -134,7 +134,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">2</span>
+          <span class="site-state-item-count">3</span>
           <span class="site-state-item-name">posts</span>
         </a>
       </div>
@@ -190,9 +190,15 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">Posted on</span>
-      
 
-      <time title="Created: 2026-03-19 20:07:27 / Modified: 22:33:30" itemprop="dateCreated datePublished" datetime="2026-03-19T20:07:27+08:00">2026-03-19</time>
+      <time title="Created: 2026-03-19 20:07:27" itemprop="dateCreated datePublished" datetime="2026-03-19T20:07:27+08:00">2026-03-19</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">Edited on</span>
+      <time title="Modified: 2026-03-21 18:53:37" itemprop="dateModified" datetime="2026-03-21T18:53:37+08:00">2026-03-21</time>
     </span>
 
   
@@ -209,14 +215,14 @@
 <p>​	<strong>动态网站：<strong>网页不是事先存在的 HTML 文件，而是当用户访问时，由服务器</strong>实时拼装</strong>出来的。<br>​	<strong>静态网站：<strong>它是互联网上最基础、最原始的一种网站形式。简单来说，<strong>静态网站就是由一组固定内容的文件构成的网站</strong>。这里的“静态”指的是网站的每一个页面都是一个</strong>实实在在存在的、内容固定不变</strong>的物理文件。</p>
 <p>​	好消息是这让静态网站不会遭受像动态网站一样的如 SQL 注入（一种通过向数据库注入恶意代码来攻击网站的方式）、后台弱密码等攻击。</p>
 <h3 id="寻找傻瓜教程"><a href="#寻找傻瓜教程" class="headerlink" title="- 寻找傻瓜教程"></a>- 寻找傻瓜教程</h3><p>​		在一番挑拣中找到了你——【[教程]Hexo &amp; Github搭建自己的专属博客】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Eg41157tL/?share_source=copy_web&vd_source=15ca7a1758cbc44cee4ccfc3a3beca43">https://www.bilibili.com/video/BV1Eg41157tL/?share_source=copy_web&amp;vd_source=15ca7a1758cbc44cee4ccfc3a3beca43</a></p>
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=504901726&bvid=BV1Eg41157tL&cid=393317199&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=504901726&bvid=BV1Eg41157tL&cid=393317199&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 <p>主要是声音、界面清晰，讲解不拖沓，内容清楚明确。十分适合作为一个简陋的开始。</p>
 <h3 id="安装Git和NodeJS"><a href="#安装Git和NodeJS" class="headerlink" title="- 安装Git和NodeJS"></a>- 安装Git和NodeJS</h3><p>​		十分令人省心的是我已事先安过，可喜可贺。作为菜鸟第一次享受到了已拥有基础工具的快感。然后再Git中绑定Github账号，打开Git Bash并且输入命令：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config --global user.name &quot;your name&quot;</span><br><span class="line">git config --global user.email email@example.com</span><br></pre></td></tr></table></figure>
 
 <p>​		不禁令人震惊git是什么竟有如此神力与github联动？它们之间有何关联呢。带着好奇的心情搜索到了此视频：【Git + GitHub 10分钟完全入门】 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1KD4y1S7FL/?share_source=copy_web&vd_source=15ca7a1758cbc44cee4ccfc3a3beca43">https://www.bilibili.com/video/BV1KD4y1S7FL/?share_source=copy_web&amp;vd_source=15ca7a1758cbc44cee4ccfc3a3beca43</a></p>
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=711226636&bvid=BV1KD4y1S7FL&cid=206667600&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>		
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=711226636&bvid=BV1KD4y1S7FL&cid=206667600&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>		
 
 <p>​		Git,我们使用人数众多的分布式版本控制系统，不过这个视频只讲了部分操作，让我更理解程序员是如何通过git控制仓库的，但是git为什么能控制GitHub？这里引用d老师的倾情讲解：</p>
 <p>​		1. Git：本地的版本控制工具</p>
@@ -294,6 +300,9 @@
                 </a>
             </div>
             <div class="post-nav-item">
+                <a href="/2026/03/21/%E7%AC%AC%E4%B8%89%E5%91%A8%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97/" rel="next" title="第三周学习日志">
+                  第三周学习日志 <i class="fa fa-angle-right"></i>
+                </a>
             </div>
           </div>
     </footer>
